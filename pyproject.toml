@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowton"
+version = "0.1.0"
+description = "AI-powered automation CLI by Flowton"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Marlon Steiner", email = "hello@flowton.io" }
+]
+keywords = ["automation", "ai", "cli", "workflow", "flowton"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Utilities",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1.0",
+]
+
+[project.urls]
+Homepage = "https://flowton.io"
+Repository = "https://github.com/FlowtonAI/flowton-cli"
+Issues = "https://github.com/FlowtonAI/flowton-cli/issues"
+
+[project.scripts]
+flowton = "flowton.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["flowton*"]
